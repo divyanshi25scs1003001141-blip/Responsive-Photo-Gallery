@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PhotoVista: a responsive gallery of nature, architecture, travel and wildlife photography.">
+  <title>PhotoVista – Responsive Photo Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="logo" href="#top">PhotoVista</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#top">Home</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>The world, one quiet frame at a time</h1>
+        <p>Photographs of wild places, bold buildings, far-off streets and the animals that live among them.</p>
+        <a class="button" href="#gallery">Browse the gallery</a>
+      </div>
+    </section>
+
+    <section class="section" id="gallery" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Gallery</h2>
+      <p>Pick a category, or select a photo to see it larger.</p>
+
+      <div class="filters" role="group" aria-label="Filter photos by category">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="nature" aria-pressed="false">Nature</button>
+        <button type="button" data-filter="architecture" aria-pressed="false">Architecture</button>
+        <button type="button" data-filter="travel" aria-pressed="false">Travel</button>
+        <button type="button" data-filter="wildlife" aria-pressed="false">Wildlife</button>
+      </div>
+      <p class="count" id="count" aria-live="polite">Showing 9 photos</p>
+
+      <div class="gallery">
+        <figure class="card" data-category="nature">
+          <button type="button" class="card-btn">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=75" alt="River winding through a valley below tall granite cliffs" width="800" height="600" loading="lazy">
+          </button>
+          <figcaption><span>Nature</span><h3>Valley of stillness</h3><p>Granite walls watching over a slow river.</p></figcaption>
+        </figure>
+
+        <figure class="card" data-category="architecture">
+          <button type="button" class="card-btn">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=75" alt="Glass skyscrapers seen from street level" width="800" height="600" loading="lazy">
+          </button>
+          <figcaption><span>Architecture</span><h3>Glass and sky</h3><p>Towers that borrow their colour from the clouds.</p></figcaption>
+        </figure>
+
+        <figure class="card" data-category="wildlife">
+          <button type="button" class="card-btn">
+            <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=800&q=75" alt="Close-up of a lion" width="800" height="600" loading="lazy">
+          </button>
+          <figcaption><span>Wildlife</span><h3>The calm king</h3><p>A steady gaze that needs no roar.</p></figcaption>
+        </figure>
+
+        <figure class="card" data-category="travel">
+          <button type="button" class="card-btn">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=75" alt="Eiffel Tower rising above the city of Paris" width="800" height="600" loading="lazy">
+          </button>
+          <figcaption><span>Travel</span><h3>Paris at dusk</h3><p>The city softens as the lights come on.</p></figcaption>
+        </figure>
+
+        <figure class="card" data-category="nature">
+          <button type="button" class="card-btn">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=75" alt="Sunlight streaming through trees in a green forest" width="800" height="600" loading="lazy">
+          </button>
+          <figcaption><span>Nature</span><h3>Forest morning</h3><p>First light finding its way to the floor.</p></figcaption>
+        </figure>
+
+        <figure class="card" data-category="wildlife">
+          <button type="button" class="card-btn">
+            <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=800&q=75" alt="Red fox looking alert" width="800" height="600" loading="lazy">
+          </button>
+          <figcaption><span>Wildlife</span><h3>Red fox</h3><p>Curious, careful and ready to vanish.</p></figcaption>
+        </figure>
+
+        <figure class="card" data-category="architecture">
+          <button type="button" class="card-btn">
+            <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=75" alt="White modern building with sharp angles" width="800" height="600" loading="lazy">
+          </button>
+          <figcaption><span>Architecture</span><h3>White geometry</h3><p>Clean lines drawn by sun and shadow.</p></figcaption>
+        </figure>
+
+        <figure class="card" data-category="travel">
+          <button type="button" class="card-btn">
+            <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=800&q=75" alt="Boats on a canal lined with old buildings in Venice" width="800" height="600" loading="lazy">
+          </button>
+          <figcaption><span>Travel</span><h3>Venice waterways</h3><p>Where every street has a reflection.</p></figcaption>
+        </figure>
+
+        <figure class="card" data-category="wildlife">
+          <button type="button" class="card-btn">
+            <img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&w=800&q=75" alt="Elephant walking outdoors" width="800" height="600" loading="lazy">
+          </button>
+          <figcaption><span>Wildlife</span><h3>Gentle giant</h3><p>Unhurried steps across open ground.</p></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <h2>About PhotoVista</h2>
+      <p>PhotoVista is a small gallery for people who like to slow down and look. Each collection gathers a different way of seeing the world.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>PhotoVista</strong></p>
+    <p>Designed and built by Divyanshi Gupta. Photos from Unsplash.</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <!-- Photo preview: <dialog> closes with the Escape key automatically -->
+  <dialog id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-content">
+      <button type="button" id="close-btn">Close</button>
+      <img id="lightbox-img" alt="">
+      <h2 id="lightbox-title"></h2>
+      <p id="lightbox-text"></p>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
